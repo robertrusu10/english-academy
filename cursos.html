@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Cursos | Little Explorers</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">🦁 Little<span>Explorers</span></a>
+        <button class="menu-toggle">☰</button>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="cursos.html" style="color:var(--coral)">Cursos</a>
+            <a href="actividades.html">Juegos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="precios.html">Tarifas</a>
+            <a href="reservar.html" class="btn btn-primary">Clase Gratis</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1 class="section-title">Programas Educativos</h1>
+        
+        <!-- Aquí están los filtros corregidos -->
+        <div class="filters">
+            <button class="btn btn-outline filter-btn btn-primary" data-filter="all">Todos</button>
+            <button class="btn btn-outline filter-btn" data-filter="infantil">Infantil (4-6)</button>
+            <button class="btn btn-outline filter-btn" data-filter="junior">Junior (7-9)</button>
+            <button class="btn btn-outline filter-btn" data-filter="senior">Senior (10-12)</button>
+        </div>
+
+        <div class="grid">
+            <!-- Curso 4-6 años -->
+            <div class="card course-item" data-category="infantil" style="border-color: var(--yellow)">
+                <span class="badge">4 a 6 años</span>
+                <h3>⭐ Little Stars</h3>
+                <p>Introducción fonética, canciones, colores y vocabulario básico mediante manualidades.</p>
+                <a href="curso-detalle.html" class="btn btn-secondary" style="margin-top:1rem; width:100%">Ver Detalles</a>
+            </div>
+            
+            <!-- Curso 7-9 años -->
+            <div class="card course-item" data-category="junior" style="border-color: var(--mint)">
+                <span class="badge">7 a 9 años</span>
+                <h3>🧭 Junior Explorers</h3>
+                <p>Desarrollo de lectura y escritura. Juegos de rol y proyectos creativos en equipo.</p>
+                <a href="curso-detalle.html" class="btn btn-secondary" style="margin-top:1rem; width:100%">Ver Detalles</a>
+            </div>
+            
+            <!-- Curso 10-12 años -->
+            <div class="card course-item" data-category="senior" style="border-color: var(--coral)">
+                <span class="badge">10 a 12 años</span>
+                <h3>🚀 Young Adventurers</h3>
+                <p>Preparación para exámenes oficiales, debates y comprensión auditiva avanzada.</p>
+                <a href="curso-detalle.html" class="btn btn-secondary" style="margin-top:1rem; width:100%">Ver Detalles</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

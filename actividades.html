@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos Interactivos | Little Explorers</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">🦁 Little<span>Explorers</span></a>
+        <nav><a href="index.html" class="btn btn-secondary">Volver al inicio</a></nav>
+    </header>
+
+    <div class="container">
+        <h1 class="section-title">Play & Learn 🎮</h1>
+        
+        <div class="game-box" style="max-width: 700px; margin: 0 auto;">
+            <h2>Memory Game: Animals</h2>
+            <p>Encuentra las parejas. ¡Pon a prueba tu memoria!</p>
+            
+            <div class="memory-grid" id="memory-board"></div>
+            
+            <!-- Este es el mensaje que aparecerá cuando ganen -->
+            <div id="win-message" style="display: none; margin-top: 2rem; padding: 1.5rem; background: #e6fffa; border-radius: 12px; border: 2px solid var(--mint);">
+                <h2 style="color: var(--mint); font-size: 2.5rem; margin-bottom: 0.5rem;">¡HAS GANADO! 🎉</h2>
+                <p style="margin-bottom: 1rem; font-weight: bold;">¡Eres un explorador de primera!</p>
+                <button class="btn btn-primary" onclick="initGame()">Jugar de Nuevo 🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/juegos.js"></script>
+</body>
+</html>
